@@ -16,6 +16,6 @@ public sealed class HealthEndpointTests(WebApplicationFactory<Program> factory)
         var body = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
 
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
-        Assert.Equal("Healthy", body);
+        Assert.Equal("Broken", body);
     }
 }
